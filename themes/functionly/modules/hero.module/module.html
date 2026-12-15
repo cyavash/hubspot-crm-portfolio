@@ -1,0 +1,11 @@
+<section class="hs-container" id="home">
+<div class="hsc-wrap">
+<h1>{{ module.title|escape }}</h1>
+<p>{{ module.subtitle|escape }}</p>
+<a class="btn" href="https://labs.functionly.com/sign-up">{{ module.cta|escape }} <span aria-hidden="true">→</span></a>
+<div class="hscw-video">
+<video muted playsinline loop controls preload="none" aria-label="Functionly product walkthrough" poster="{{ get_asset_url('../../images/product.webp') }}" src="{{ module.video_url|escape_url }}"></video>
+<a class="fallback" hidden href="https://www.functionly.com/features">Explore features on Functionly →</a>
+</div>
+</div>
+</section>

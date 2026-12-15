@@ -1,0 +1,29 @@
+<!--
+  templateType: page
+  isAvailableForNewContent: true
+  label: Functionly homepage
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Functionly | Workforce planning and org design</title>
+<meta name="description" content="Explore workforce scenarios, reporting lines and headcount plans with Functionly.">
+<link rel="stylesheet" href="{{ get_asset_url('../css/home.css') }}">
+<script defer src="{{ get_asset_url('../js/home.js') }}"></script>
+{{ standard_header_includes }}
+</head>
+<body>
+{% module "navigation" path="../modules/navigation" %}
+<main>
+{% module "hero" path="../modules/hero" %}
+{% module "customers" path="../modules/customers" %}
+{% module "explorer" path="../modules/explorer" %}
+{% module "features" path="../modules/features" %}
+{% module "stories" path="../modules/stories" %}
+</main>
+{% module "footer" path="../modules/footer" %}
+{{ standard_footer_includes }}
+</body>
+</html>

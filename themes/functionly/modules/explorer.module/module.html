@@ -1,0 +1,14 @@
+<section class="ds-container" id="explore">
+<div class="dsc-head"><h2>{{ module.title|escape }}</h2><p>{{ module.description|escape }}</p>
+<a class="btn demo" href="{{ module.demo|escape_url }}">Watch demo ▶</a></div>
+<div class="switches" role="group" aria-label="Choose a product view">
+<button type="button" aria-pressed="true" data-art="https://www.functionly.com/hs-fs/hubfs/Org%20Visualization_01.jpg?width=2000&amp;name=Org%20Visualization_01.jpg">Org visualization</button>
+<button type="button" aria-pressed="false" data-art="https://www.functionly.com/hs-fs/hubfs/Dotted%20line%20reporting_01.jpg?width=2000&amp;name=Dotted%20line%20reporting_01.jpg">Dotted-line reporting</button>
+<button type="button" aria-pressed="false" data-art="https://www.functionly.com/hs-fs/hubfs/Scenario%20modelling_01.jpg?width=2000&amp;name=Scenario%20modelling_01.jpg">Scenario modeling</button>
+<button type="button" aria-pressed="false" data-art="https://www.functionly.com/hs-fs/hubfs/Forecast_01.jpg?width=2000&amp;name=Forecast_01.jpg">Headcount forecasts</button>
+<button type="button" aria-pressed="false" data-art="https://www.functionly.com/hs-fs/hubfs/Workforce%20Planning_01.jpg?width=2000&amp;name=Workforce%20Planning_01.jpg">Workforce planning</button>
+<button type="button" aria-pressed="false" data-art="https://www.functionly.com/hs-fs/hubfs/Accountability%20Mapping_01.jpg?width=2000&amp;name=Accountability%20Mapping_01.jpg">Accountability mapping</button>
+<button type="button" aria-pressed="false" data-art="https://www.functionly.com/hs-fs/hubfs/Sharing%20%26%20collaboration_01.jpg?width=2000&amp;name=Sharing%20%26%20collaboration_01.jpg">Collaboration &amp; sharing</button></div>
+<img class="screen" src="https://www.functionly.com/hs-fs/hubfs/Org%20Visualization_01.jpg?width=2000&amp;name=Org%20Visualization_01.jpg" alt="Org visualization" loading="lazy">
+<dialog aria-label="Functionly demo"><form method="dialog"><button>Close ×</button></form><video controls playsinline preload="none" src="{{ module.demo|escape_url }}"></video></dialog>
+</section>

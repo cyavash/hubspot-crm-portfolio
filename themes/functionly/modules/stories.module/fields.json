@@ -1,0 +1,16 @@
+[
+  {
+    "name": "title",
+    "label": "title",
+    "type": "text",
+    "default": "Why companies trust Functionly with their org design",
+    "required": true
+  },
+  {
+    "name": "start",
+    "label": "start",
+    "type": "text",
+    "default": "It’s easy to get started",
+    "required": true
+  }
+]

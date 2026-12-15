@@ -1,0 +1,9 @@
+[
+  {
+    "name": "trial_label",
+    "label": "trial label",
+    "type": "text",
+    "default": "Free Trial",
+    "required": true
+  }
+]

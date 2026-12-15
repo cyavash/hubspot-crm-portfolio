@@ -1,0 +1,23 @@
+[
+  {
+    "name": "title",
+    "label": "title",
+    "type": "text",
+    "default": "Org design - beautifully simplified",
+    "required": true
+  },
+  {
+    "name": "description",
+    "label": "description",
+    "type": "text",
+    "default": "Clarify the real org behind the chart in your new sandbox for bold moves.",
+    "required": true
+  },
+  {
+    "name": "demo",
+    "label": "demo",
+    "type": "text",
+    "default": "https://www.functionly.com/hubfs/Building%20Brixels%20Future%20Workforce.mp4",
+    "required": true
+  }
+]

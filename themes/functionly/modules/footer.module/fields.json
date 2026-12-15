@@ -1,0 +1,9 @@
+[
+  {
+    "name": "brand",
+    "label": "brand",
+    "type": "text",
+    "default": "Functionly",
+    "required": true
+  }
+]

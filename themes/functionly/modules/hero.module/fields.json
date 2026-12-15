@@ -1,0 +1,30 @@
+[
+  {
+    "name": "title",
+    "label": "title",
+    "type": "text",
+    "default": "Your future org starts here",
+    "required": true
+  },
+  {
+    "name": "subtitle",
+    "label": "subtitle",
+    "type": "text",
+    "default": "Visualize. Compare. Map. Workforce design for a fast changing world.",
+    "required": true
+  },
+  {
+    "name": "cta",
+    "label": "cta",
+    "type": "text",
+    "default": "Start free trial",
+    "required": true
+  },
+  {
+    "name": "video_url",
+    "label": "video url",
+    "type": "text",
+    "default": "https://www.functionly.com/hubfs/Functionly%20Video_Homepage%20Video_under50.mp4",
+    "required": true
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "name": "title",
+    "label": "title",
+    "type": "text",
+    "default": "Everything you need to design your future workforce",
+    "required": true
+  }
+]
