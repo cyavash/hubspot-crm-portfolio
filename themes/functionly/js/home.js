@@ -25,7 +25,7 @@
     hero.nextElementSibling.hidden = false;
     hero.controls = false;
   });
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData)
+  if (matchMedia('(min-width: 721px) and (prefers-reduced-motion: no-preference)').matches && !navigator.connection?.saveData)
     hero.play().catch(() => {});
   const dialog = document.querySelector('dialog');
   const movie = dialog.querySelector('video');
