@@ -10,7 +10,7 @@
     "name": "security",
     "label": "security",
     "type": "text",
-    "default": "",
+    "default": "We maintain the highest standards of data security and protection and are SOC 2 Type II certified.",
     "required": true
   }
 ]
