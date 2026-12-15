@@ -21,7 +21,6 @@ def render(match):
 
 page = re.sub(r'{% module "\w+" path="../modules/([\w-]+)" %}', render, page)
 page = re.sub(r"{{ get_asset_url\('(?:\.\./)+(.*?)'\) }}", lambda m: prefix + m[1], page)
-page = page.replace('href="https://www.functionly.com/orginometry"', 'href="functionly-blog.html"')
 if "{{" in page or "{%" in page:
     raise ValueError("Unhandled HubL expression")
 (root.parents[1] / "functionly.html").write_text(page)

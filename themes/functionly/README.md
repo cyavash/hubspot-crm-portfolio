@@ -12,7 +12,7 @@ Newly authored focused HubL templates based on the original client website's inf
 
 The homepage adapts the public Functionly page layout and product media. The original [earlier theme](https://github.com/cyavash/Functionly) remains separate. This is a portfolio implementation, with links to Functionly for signup and login. Video, customer logos and feature illustrations use public Functionly URLs. The cover, video fallback and brand mark are local.
 
-Run `python3 themes/functionly/build.py` from the repository root to regenerate `functionly.html` for GitHub Pages. This renders the field defaults, shared styles and scripts used here. Only the small subset of HubL used by this homepage is supported. The demo links to the local blog. The CMS template links to Functionly’s live blog.
+Run `python3 themes/functionly/build.py` from the repository root to regenerate `functionly.html` for GitHub Pages. This renders the field defaults, shared styles and scripts used here. Only the small subset of HubL used by this homepage is supported. Both versions link to the live Functionly site. Newsletter enrollment takes place there.
 
 ## Scope and validation
 

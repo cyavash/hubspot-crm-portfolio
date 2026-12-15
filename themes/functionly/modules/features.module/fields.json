@@ -5,5 +5,12 @@
     "type": "text",
     "default": "Everything you need to design your future workforce",
     "required": true
+  },
+  {
+    "name": "security",
+    "label": "security",
+    "type": "text",
+    "default": "",
+    "required": true
   }
 ]

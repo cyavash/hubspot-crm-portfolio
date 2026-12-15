@@ -1,9 +1,9 @@
 [
   {
-    "name": "brand",
-    "label": "brand",
+    "name": "title",
+    "label": "title",
     "type": "text",
-    "default": "Functionly",
+    "default": "Workforce design for a fast changing world",
     "required": true
   }
 ]
