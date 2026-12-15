@@ -1,204 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
- <meta charset="utf-8"/>
- <meta name="viewport" content="width=device-width, initial-scale=1"/>
- <title>Siavash Zahir | HubSpot Solutions Architect & Developer</title>
- <meta name="description" content="HubSpot Solutions Architect & Developer for CRM, automation and CMS. Full-stack website design and development, integrations, and HubSpot email design by Siavash Zahir."/>
- <meta name="theme-color" content="#193b32"/>
- <link rel="stylesheet" href="studio.css"/>
- <link rel="stylesheet" href="project-covers.css?v=20261017-covers"/>
- <link rel="stylesheet" href="portfolio-home.css?v=20261106"/>
- <script src="portfolio-home.js?v=20261106" defer></script>
- <link rel="canonical" href="https://cyavash.github.io/hubspot-crm-portfolio/"/>
- <meta property="og:type" content="website"/>
- <meta property="og:title" content="Siavash Zahir | HubSpot Solutions Architect & Developer"/>
- <meta property="og:description" content="CRM, Automation & CMS. Explore full-stack websites, connected business systems and email design."/>
- <meta property="og:url" content="https://cyavash.github.io/hubspot-crm-portfolio/"/>
- <meta property="og:image" content="https://cyavash.github.io/hubspot-crm-portfolio/bbwa-preview.webp"/>
- <meta name="twitter:card" content="summary_large_image"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Siavash Zahir | Portfolio</title>
+  <link rel="canonical" href="https://siavash.tech/">
+  <script>
+    const destination = new URL("https://siavash.tech/");
+    const sections = new Map([
+      ["work","work"], ["expertise","expertise"], ["lab","work"],
+      ["about","approach"], ["engagements","engagements"], ["contact","contact"]
+    ]);
+    const section = sections.get(location.hash.slice(1));
+    if (section) destination.hash = section;
+    else if (document.referrer.startsWith("https://siavash.tech/")) destination.hash = "work";
+    location.replace(destination.href);
+  </script>
+  <meta http-equiv="refresh" content="0;url=https://siavash.tech/">
 </head>
-<body class="portfolio-index">
- <a class="skip-link" href="#main">Skip to content</a>
- <header class="studio-header home-header">
-  <a class="studio-wordmark" href="index.html" aria-label="Siavash Zahir homepage"><span class="studio-symbol">s.</span><span class="wordmark-name">SIAVASH ZAHIR<span>HubSpot Solutions Architect &amp; Developer</span></span></a>
-  <nav aria-label="Main navigation"><a href="#work">Selected work</a><a href="#expertise">Expertise</a><a href="#engagements">Engagements</a><a class="nav-contact" href="https://www.upwork.com/freelancers/siavash/">Work with me <span aria-hidden="true">&#8599;</span></a></nav>
- </header>
- <main class="index-shell home-shell" id="main">
-  <section class="home-hero" aria-labelledby="hero-title">
-   <div class="hero-main"><p class="eyebrow"><span class="status-mark" aria-hidden="true"></span> INDEPENDENT HUBSPOT ARCHITECT &amp; DEVELOPER</p>
-    <h1 id="hero-title">HubSpot Solutions<br/>Architect &amp;<br/><em>Developer.</em></h1>
-    <p class="hero-description">I turn disconnected CRM processes into systems your team can trust. HubSpot architecture, automation and integrations, with the hands-on development to take the work from diagnosis to a tested, documented release.</p>
-    <div class="hero-actions"><a class="home-button" href="#work">Explore selected work <span aria-hidden="true">&#8595;</span></a><a class="hero-secondary" href="https://siavash.tech/">About my work <span aria-hidden="true">&#8599;</span></a></div>
-   </div>
-   <aside class="hero-aside" aria-label="Experience and specialties"><span class="aside-label">ARCHITECTURE. DESIGN. IMPLEMENTATION.</span><p>Senior ownership.<br/><strong>From the first audit<br/>to the final handover.</strong></p><ul><li>CRM architecture &amp; automation</li><li>APIs, n8n &amp; Zapier integrations</li><li>Website &amp; email design</li><li>HubSpot CMS &amp; WordPress</li></ul></aside>
-  </section>
-<div class="proof-strip" aria-label="Professional track record"><div><strong>13+ years</strong><span>Web, CRM &amp; business systems</span></div><div><strong>8x certified</strong><span>HubSpot expertise</span></div><div><strong>Top Rated Plus</strong><span>On Upwork</span></div><a href="https://www.upwork.com/freelancers/siavash/">Read client feedback <span aria-hidden="true">↗</span></a></div>
-  <section class="selected-work" id="work" aria-labelledby="work-title">
-   <div class="section-head"><div><p class="eyebrow">SELECTED PROJECTS</p><h2 id="work-title">Architecture you can explore.<br/>Design you can see.</h2></div><p>Explore the interfaces, implementation details<br class="desktop-break"/> and connected processes behind each project.</p></div>
-   <div class="work-toolbar">
-    <div class="project-filters" data-project-filters hidden role="group" aria-label="Filter projects">
-     <button type="button" data-project-filter="all" aria-pressed="true">All work</button>
-     <button type="button" data-project-filter="crm" aria-pressed="false">CRM &amp; automation</button>
-     <button type="button" data-project-filter="web" aria-pressed="false">CMS &amp; websites</button>
-     <button type="button" data-project-filter="email" aria-pressed="false">Email &amp; quotes</button>
-    </div>
-    <p class="project-count" data-project-count role="status" aria-live="polite">9 projects</p>
-   </div>
-   <div class="index-grid work-grid"><article class="index-card featured-project" data-project data-category="crm web">
- <a class="project-art-link" aria-label="Open Building Brokers WA qualification & crm automation" href="bbwa.html">
-      <img alt="Building Brokers WA project preview" height="960" loading="eager" fetchpriority="high" src="bbwa-preview.webp" width="1440"/>
-     </a>
- <div class="index-card-content">
-  <div class="project-topline"><p class="eyebrow">Qualification & CRM automation</p><span class="project-number">01</span></div>
-  <h3><a href="bbwa.html">Building Brokers WA</a></h3>
-  <p class="project-summary">A WordPress-to-HubSpot qualification journey connecting a four-step form to CRM mapping, lead ownership, automated follow-up, booking and Breeze AI handoff.</p>
-  <ul class="project-tags" aria-label="Project capabilities"><li>Qualification</li><li>Automation</li><li>AI handoff</li></ul>
-  <div class="index-card-links"><a href="bbwa.html">Explore the qualification flow <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/blob/main/qualification.js" aria-label="View Building Brokers WA source code">Source code <span aria-hidden="true">&#8599;</span></a></div>
- </div>
-</article>
-<article class="index-card" data-project data-category="crm">
- <a class="project-art-link" aria-label="Open Enveseur service hub & ai support" href="enveseur.html">
-      <img alt="Enveseur project preview" height="960" loading="lazy" src="enveseur-preview.webp" width="1440"/>
-     </a>
- <div class="index-card-content">
-  <div class="project-topline"><p class="eyebrow">Service Hub & AI support</p><span class="project-number">02</span></div>
-  <h3><a href="enveseur.html">Enveseur</a></h3>
-  <p class="project-summary">A connected support experience across brands and languages, with knowledge sources and a clear route to human support.</p>
-  <ul class="project-tags" aria-label="Project capabilities"><li>Service Hub</li><li>Breeze AI</li></ul>
-  <div class="index-card-links"><a href="enveseur.html">Explore the case <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/blob/main/enveseur.html" aria-label="View Enveseur source code">Source code <span aria-hidden="true">&#8599;</span></a></div>
- </div>
-</article>
-<article class="index-card" data-project data-category="web">
- <a class="project-art-link" aria-label="Open Functionly figma-to-hubspot development" href="functionly.html">
-      <img src="functionly-preview.webp" width="1520" height="1013" alt="Functionly homepage with workforce design demo" loading="lazy" style="display:block;width:100%;height:auto;padding:0;aspect-ratio:1520/1013"/>
-     </a>
- <div class="index-card-content">
-  <div class="project-topline"><p class="eyebrow">Figma-to-HubSpot development</p><span class="project-number">03</span></div>
-  <h3><a href="functionly.html">Functionly</a></h3>
-  <p class="project-summary">Figma-to-HubSpot website design and development, with a responsive homepage, product explorer and searchable blog.</p>
-  <ul class="project-tags" aria-label="Project capabilities"><li>HubSpot CMS</li><li>HubL modules</li></ul>
-  <div class="index-card-links"><a href="functionly.html">Explore the website preview <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/tree/main/themes/functionly" aria-label="View Functionly source code">Source code <span aria-hidden="true">&#8599;</span></a></div>
- </div>
-</article>
-<article class="index-card" data-project data-category="web crm">
- <a class="project-art-link" aria-label="Open DataBiologics wordpress & connected crm" href="databiologics.html">
-      <img alt="DataBiologics project preview" height="960" loading="lazy" src="databiologics-preview.webp" width="1440"/>
-     </a>
- <div class="index-card-content">
-  <div class="project-topline"><p class="eyebrow">WordPress & connected CRM</p><span class="project-number">04</span></div>
-  <h3><a href="databiologics.html">DataBiologics</a></h3>
-  <p class="project-summary">Website design and development connected to HubSpot lead capture, lifecycle tracking, routing and reporting.</p>
-  <ul class="project-tags" aria-label="Project capabilities"><li>WordPress</li><li>HubSpot CRM</li></ul>
-  <div class="index-card-links"><a href="databiologics.html">Explore the website preview <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/tree/main/wordpress/databiologics" aria-label="View DataBiologics source code">Source code <span aria-hidden="true">&#8599;</span></a></div>
- </div>
-</article>
-<article class="index-card" data-project data-category="email">
- <a class="project-art-link" aria-label="Open The National College hubspot email design & development" href="email.html">
-      <div class="email-design-cover" aria-hidden="true">
-       <span class="email-cover-eyebrow">THE NATIONAL COLLEGE / HUBSPOT EMAIL DESIGN</span>
-       <strong>Five templates.<br/><em>One coherent experience.</em></strong>
-       <span class="email-cover-gallery">
-        <img src="neg-2-latest.png" alt="" width="640" height="2349" loading="lazy"/>
-        <img src="neg-1-latest.png" alt="" width="640" height="2349" loading="lazy"/>
-        <img src="neg-3-latest.png" alt="" width="640" height="2349" loading="lazy"/>
-       </span>
-      </div>
-     </a>
- <div class="index-card-content">
-  <div class="project-topline"><p class="eyebrow">HubSpot email design & development</p><span class="project-number">05</span></div>
-  <h3><a href="email.html">The National College</a></h3>
-  <p class="project-summary">Five coordinated email formats, from Figma design to responsive HubSpot templates and reusable content.</p>
-  <ul class="project-tags" aria-label="Project capabilities"><li>Email design</li><li>HubSpot templates</li></ul>
-  <div class="index-card-links"><a href="email.html">Explore the email designs <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/blob/main/email.html" aria-label="View The National College source code">Source code <span aria-hidden="true">&#8599;</span></a></div>
- </div>
-</article>
-<article class="index-card" data-project data-category="web">
- <a class="project-art-link" aria-label="Open StartDeliver hubspot theme development" href="startdeliver.html">
-      <div class="project-cover startdeliver-cover" aria-hidden="true">
-       <div class="cover-desktop">
-        <div class="cover-toolbar"><b class="cover-sd-logo">START<span>DELIVER</span><em>.</em></b><span>Platform &nbsp; Integrations</span><i>Get a demo &#8599;</i></div>
-        <div class="cover-sd-hero"><div><small>BUILT AROUND YOUR CUSTOMERS</small><strong>Finally, a platform<br/>made for<br/><em>Customer Success.</em></strong><p>Know when to reach out.<br/>Make every customer count.</p><b>Get a demo &#8599;</b></div><img src="project-art/startdeliver-platform.png" alt="" width="1181" height="719" loading="lazy"/></div>
-        <div class="cover-sd-outcomes"><span>01 / ONBOARD</span><span>02 / ENGAGE</span><span>03 / GROW</span></div>
-       </div>
-       <div class="cover-phone"><div class="cover-phone-speaker"></div><b class="cover-sd-logo">START<span>DELIVER</span><em>.</em></b><div class="phone-sd-copy"><small>CUSTOMER SUCCESS</small><strong>Finally, a platform<br/>made for<br/><em>Customer Success.</em></strong><b>Get a demo &#8599;</b></div><img class="phone-platform" src="project-art/startdeliver-platform.png" alt="" width="1181" height="719" loading="lazy"/><span class="phone-bottom-label">ONBOARD &nbsp; ENGAGE &nbsp; GROW</span></div>
-      </div>
-     </a>
- <div class="index-card-content">
-  <div class="project-topline"><p class="eyebrow">HubSpot theme development</p><span class="project-number">06</span></div>
-  <h3><a href="startdeliver.html">StartDeliver</a></h3>
-  <p class="project-summary">A public HubSpot reference build with reusable modules, customer stories and accessible interactions, separate from the client production website.</p>
-  <ul class="project-tags" aria-label="Project capabilities"><li>HubSpot theme</li><li>Native interactions</li></ul>
-  <div class="index-card-links"><a href="startdeliver.html">Explore the website preview <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/tree/main/themes/startdeliver" aria-label="View StartDeliver source code">Source code <span aria-hidden="true">&#8599;</span></a></div>
- </div>
-</article>
-<article class="index-card" data-project data-category="web">
- <a class="project-art-link" aria-label="Open Skopenow hubspot product-page development" href="skopenow.html">
-      <img alt="Skopenow project preview" height="960" loading="lazy" src="skopenow-preview.webp" width="1440"/>
-     </a>
- <div class="index-card-content">
-  <div class="project-topline"><p class="eyebrow">HubSpot product-page development</p><span class="project-number">07</span></div>
-  <h3><a href="skopenow.html">Skopenow</a></h3>
-  <p class="project-summary">A focused product-page implementation that turns a complex platform into a clear, responsive experience.</p>
-  <ul class="project-tags" aria-label="Project capabilities"><li>HubSpot CMS</li><li>Product page</li></ul>
-  <div class="index-card-links"><a href="skopenow.html">Explore the product preview <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/tree/main/themes/skopenow" aria-label="View Skopenow source code">Source code <span aria-hidden="true">&#8599;</span></a></div>
- </div>
-</article>
-<article class="index-card" data-project data-category="crm">
- <a class="project-art-link" aria-label="Open RMDY Academy intake & integration architecture" href="rmdy.html">
-      <img alt="RMDY Academy project preview" height="960" loading="lazy" src="rmdy-preview.webp" width="1440"/>
-     </a>
- <div class="index-card-content">
-  <div class="project-topline"><p class="eyebrow">Intake & integration architecture</p><span class="project-number">08</span></div>
-  <h3><a href="rmdy.html">RMDY Academy</a></h3>
-  <p class="project-summary">Connected application intake with contact matching, create/update controls and submission associations.</p>
-  <ul class="project-tags" aria-label="Project capabilities"><li>Integrations</li><li>Data quality</li></ul>
-  <div class="index-card-links"><a href="rmdy.html">Explore the integration case <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/blob/main/rmdy.html" aria-label="View RMDY Academy source code">Source code <span aria-hidden="true">&#8599;</span></a></div>
- </div>
-</article>
-<article class="index-card" data-project data-category="email crm">
- <a class="project-art-link" aria-label="Open DataBiologics Quote interactive hubspot quote" href="quote.html">
-      <img alt="DataBiologics Quote project preview" height="960" loading="lazy" src="quote-preview.webp" width="1440"/>
-     </a>
- <div class="index-card-content">
-  <div class="project-topline"><p class="eyebrow">Interactive HubSpot quote</p><span class="project-number">09</span></div>
-  <h3><a href="quote.html">DataBiologics Quote</a></h3>
-  <p class="project-summary">A branded quote experience with billing choices, optional services, live pricing and a practical print layout.</p>
-  <ul class="project-tags" aria-label="Project capabilities"><li>HubSpot quotes</li><li>Pricing logic</li></ul>
-  <div class="index-card-links"><a href="quote.html">Try the interactive quote <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/blob/main/quote.html" aria-label="View DataBiologics Quote source code">Source code <span aria-hidden="true">&#8599;</span></a></div>
- </div>
-</article></div>
-   <p class="preview-note"><span aria-hidden="true">&#9432;</span> Public previews use sample records and interface states. Internal client data stays private.</p>
-  </section>
-  <section class="expertise-section" id="expertise" aria-labelledby="expertise-title">
-   <div class="section-head"><div><p class="eyebrow">ARCHITECTURE THROUGH TO DELIVERY</p><h2 id="expertise-title">The system. The experience.<br/>The implementation.</h2></div><p>Connected capabilities, demonstrated<br class="desktop-break"/> through the selected projects.</p></div>
-   <div class="expertise-grid">
-    <article><span class="expertise-number">01 / CRM &amp; AUTOMATION</span><h3>Build the business logic.</h3><p>CRM structure, record matching, ownership, workflows and integrations. Customer support with knowledge sources and human handoff.</p><ul><li>CRM architecture &amp; data quality</li><li>APIs, integrations &amp; automation</li><li>Service Hub &amp; Breeze AI</li></ul><div class="expertise-proof"><span>EXPLORE THE WORK</span><a href="bbwa.html">BBWA &#8599;</a><a href="enveseur.html">Enveseur &#8599;</a><a href="rmdy.html">RMDY &#8599;</a></div></article>
-    <article><span class="expertise-number">02 / FULL-STACK WEBSITES</span><h3>Design it. Build it. Connect it.</h3><p>Website design and full-stack development across the interface, CMS templates, server-side components and CRM connections.</p><ul><li>Website design &amp; Figma</li><li>HubSpot themes, HubL &amp; modules</li><li>WordPress, PHP &amp; JavaScript</li></ul><div class="expertise-proof"><span>EXPLORE THE WORK</span><a href="functionly.html">Functionly &#8599;</a><a href="databiologics.html">DataBiologics &#8599;</a><a href="startdeliver.html">StartDeliver &#8599;</a></div></article>
-    <article><span class="expertise-number">03 / EMAIL DESIGN &amp; DEVELOPMENT</span><h3>Make every detail work.</h3><p>Email design from Figma to responsive HubSpot templates. Reusable content for marketing teams, plus interactive quote experiences.</p><ul><li>Email design &amp; responsive HTML</li><li>Reusable HubSpot email templates</li><li>Quote interfaces &amp; pricing logic</li></ul><div class="expertise-proof"><span>EXPLORE THE WORK</span><a href="email.html">The National College &#8599;</a><a href="quote.html">DataBiologics Quote &#8599;</a></div></article>
-   </div>
-  </section>
-  <section class="development-lab" id="lab" aria-labelledby="lab-title">
-   <div class="section-head"><div><p class="eyebrow">DEVELOPMENT LAB</p><h2 id="lab-title">The details behind the build.</h2></div><p>Focused examples of reusable components,<br class="desktop-break"/> accessible interactions and practical implementation.</p></div>
-   <div class="lab-grid"><article class="lab-card"><a class="lab-thumb" href="components/preview.html" aria-label="Open HubL Component Studio"><img src="components/images/content-tabs.webp" alt="HubL Component Studio interface preview" width="640" height="480" loading="lazy"/></a><div><p class="eyebrow">EDITABLE HUBL MODULES</p><h3><a href="components/preview.html">HubL Component Studio</a></h3><p>Service cards, native FAQs and keyboard tabs with named content fields.</p><div class="lab-links"><a href="components/preview.html">Open demo <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/tree/main/components/hubspot/" aria-label="View HubL Component Studio source">Source <span aria-hidden="true">&#8599;</span></a></div></div></article>
-<article class="lab-card"><a class="lab-thumb" href="components/native-ui.html" aria-label="Open Accessible UI patterns"><img src="components/images/native-ui.webp" alt="Accessible UI patterns interface preview" width="640" height="480" loading="lazy"/></a><div><p class="eyebrow">NATIVE JAVASCRIPT</p><h3><a href="components/native-ui.html">Accessible UI patterns</a></h3><p>Independent disclosures, keyboard navigation and user-controlled carousels.</p><div class="lab-links"><a href="components/native-ui.html">Open demo <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/tree/main/native-ui/" aria-label="View Accessible UI patterns source">Source <span aria-hidden="true">&#8599;</span></a></div></div></article>
-<article class="lab-card"><a class="lab-thumb" href="components/wordpress.html" aria-label="Open Reusable WordPress component"><img src="components/images/wordpress.webp" alt="Reusable WordPress component interface preview" width="640" height="480" loading="lazy"/></a><div><p class="eyebrow">WORDPRESS / PHP</p><h3><a href="components/wordpress.html">Reusable WordPress component</a></h3><p>A focused service-summary shortcode with scoped styling and escaped output.</p><div class="lab-links"><a href="components/wordpress.html">Open demo <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/blob/main/WORDPRESS.md" aria-label="View Reusable WordPress component source">Source <span aria-hidden="true">&#8599;</span></a></div></div></article>
-<article class="lab-card"><a class="lab-thumb" href="kaplan-law.html" aria-label="Open Legal intake workspace"><img src="kaplan-law-preview.webp" alt="Legal intake workspace interface preview" width="640" height="480" loading="lazy"/></a><div><p class="eyebrow">ILLUSTRATIVE CRM DEMO</p><h3><a href="kaplan-law.html">Legal intake workspace</a></h3><p>A sample CRM interface exploring intake, ownership and the next follow-up.</p><div class="lab-links"><a href="kaplan-law.html">Open demo <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio/blob/main/kaplan-law.html" aria-label="View Legal intake workspace source">Source <span aria-hidden="true">&#8599;</span></a></div></div></article></div>
-  </section>
-<section class="engagement-section" id="engagements" aria-labelledby="engagement-title">
-<div class="section-head"><div><p class="eyebrow">WORK WITH ME</p><h2 id="engagement-title">Senior expertise.<br/>A practical way to start.</h2></div><p>Direct collaboration with the person<br/>designing and implementing your system.</p></div>
-<div class="engagement-grid">
-<article><span>01 / AUDIT &amp; RECOVERY</span><h3>Get clarity before changing the system.</h3><p>For unreliable data, conflicting workflows or a setup nobody fully trusts.</p><ul><li>Trace the failure back to its source</li><li>Map dependencies and ownership</li><li>Prioritize repairs and acceptance checks</li></ul><a href="https://www.upwork.com/freelancers/siavash/">Discuss an audit ↗</a></article>
-<article><span>02 / IMPLEMENTATION</span><h3>Take a defined problem through to delivery.</h3><p>For a CRM build, migration, integration, website or customer-service rollout.</p><ul><li>Agree scope and technical decisions</li><li>Build and test the complete journey</li><li>Document changes and train the team</li></ul><a href="https://www.upwork.com/freelancers/siavash/">Discuss a project ↗</a></article>
-<article><span>03 / ONGOING PARTNERSHIP</span><h3>Keep improving after the launch.</h3><p>For teams that need an experienced remote specialist with implementation ownership.</p><ul><li>Prioritized improvements and fixes</li><li>Integration and data-quality reviews</li><li>Clear updates and practical handover</li></ul><a href="https://www.upwork.com/freelancers/siavash/">Discuss ongoing support ↗</a></article>
-</div>
-<div class="portfolio-faq"><h3>Before we work together</h3>
-<details><summary>Can you take over an existing HubSpot setup?</summary><p>Yes. I start by reviewing the live configuration, data sources, workflow dependencies and integration ownership. We agree the repair scope and test cases before changing business rules.</p></details>
-<details><summary>Do you handle both architecture and development?</summary><p>Yes. I work across CRM configuration, APIs, automation, HubL and front-end development. You work directly with me from technical planning through implementation and handover.</p></details>
-<details><summary>Are these demos connected to client systems?</summary><p>The public studio contains reference builds and illustrative interfaces. It does not expose client records or send actions to production CRMs. The quote prototype is separate from native HubSpot acceptance and payments.</p></details>
-<details><summary>What should I share to get started?</summary><p>Send the business problem, the tools involved, what is already working and your target timeline. I can then define the right first step, required access and a practical scope.</p></details></div></section>
-  <section class="home-about" id="about" aria-labelledby="about-title"><div><p class="eyebrow">DESIGN THROUGH TO DELIVERY</p><h2 id="about-title">One person.<br/>From architecture<br/>to implementation.</h2><p>I connect CRM architecture, automation and full-stack development with website and email design. That means planning how the system works, designing the experience, building the CMS and integrations, and testing the complete journey before handover.</p><a href="https://siavash.tech/">More about Siavash <span aria-hidden="true">&#8599;</span></a></div><div class="about-contact"><span>HAVE A PROJECT IN MIND?</span><h3>Let’s make<br/>the pieces connect.</h3><a class="home-button light-button" href="https://www.upwork.com/freelancers/siavash/">Work with me on Upwork <span aria-hidden="true">&#8599;</span></a><p>CRM architecture, automation, CMS,<br/>full-stack development and design.</p></div></section>
- </main>
- <footer class="studio-footer home-footer"><span>&copy; 2026 Siavash Zahir</span><div><a href="https://siavash.tech/">Main portfolio <span aria-hidden="true">&#8599;</span></a><a href="https://github.com/cyavash/hubspot-crm-portfolio">Explore the source <span aria-hidden="true">&#8599;</span></a><a href="#main">Back to top <span aria-hidden="true">&#8593;</span></a></div></footer>
-</body>
+<body><p><a href="https://siavash.tech/">Visit Siavash Zahir’s portfolio</a></p></body>
 </html>

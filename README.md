@@ -2,9 +2,9 @@
 
 **Siavash Zahir | HubSpot Solutions Architect & Developer**
 
-CRM architecture, HubL development, WordPress, integrations and email systems. 13+ years across web development, CRM and business systems.
+CRM architecture, HubL development, WordPress, integrations and email systems. 14+ years across web development, CRM and business systems.
 
-[Explore the live project studio](https://cyavash.github.io/hubspot-crm-portfolio/) · [Portfolio](https://siavash.tech/) · [GitHub Projects](https://github.com/users/cyavash/projects/1)
+[View my portfolio and client work](https://siavash.tech/) · [GitHub Projects](https://github.com/users/cyavash/projects/1)
 
 ## Start here
 
@@ -130,4 +130,4 @@ npm test
 node scripts/audit-static.mjs
 ```
 
-The [siavash.tech refresh preview](https://cyavash.github.io/hubspot-crm-portfolio/website-preview/) is a separate review build. Publication here does not deploy changes to siavash.tech.
+The GitHub Pages root redirects to [siavash.tech](https://siavash.tech/). Individual demonstrations and their assets stay at their original URLs.
